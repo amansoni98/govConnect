@@ -150,3 +150,25 @@ Keywords → Department mapping:
 - Top navbar for public pages
 - Smooth hover & fade-in animations
 - Responsive grid layouts
+
+## 🎨 IMAGES
+![Citizen Registration and Login Interface – Clean centered authentication forms 
+with inline validation](images/login.png)
+
+![ Complaint Submission Form – Mandatory fields for title and description, optional 
+image upload, character count indicators ](images/complaintSubmission.png)
+
+
+![Citizen Dashboard – Complaint Tracking View – Filterable card list with 
+color-coded status badges (Pending/Amber, Ongoing/Blue, Completed/Green)](images/citizerDashboard.png)
+
+
+![Admin Management Panel – Paginated table with global search, multi-criterion 
+filter, inline status/department editing, and deletion](images/adminManagementPannel.png)
+
+
+
+![Analytics Dashboard – Summary statistics cards, Recharts bar chart 
+(department-wise), line chart (6-month trend), and summary table](images/analyticalDashboard.png)
+
+
